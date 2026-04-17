@@ -4,7 +4,7 @@
 
 cask "claude-check" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "134d224e95184cbc29d025f34025e2152c840751822584d0da46ce57122ef23e"
 
   url "https://github.com/androsovm/ClaudeCheck/releases/download/v#{version}/ClaudeCheck-#{version}.zip"
   name "ClaudeCheck"
