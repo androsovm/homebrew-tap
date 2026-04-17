@@ -3,8 +3,8 @@
 # The release.yml workflow in the main repo bumps `version` + `sha256` on each tag push.
 
 cask "claude-check" do
-  version "0.1.0"
-  sha256 "134d224e95184cbc29d025f34025e2152c840751822584d0da46ce57122ef23e"
+  version "0.1.1"
+  sha256 "12e871628bdea25624e9e531d8ed68647d07febd55fb4975721d4f387e54a401"
 
   url "https://github.com/androsovm/ClaudeCheck/releases/download/v#{version}/ClaudeCheck-#{version}.zip"
   name "ClaudeCheck"
